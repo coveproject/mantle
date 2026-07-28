@@ -1,9 +1,9 @@
-import 'resource:///org/gnome/shell/ui/environment.js';
+import 'resource:///org/cove/mantle/ui/environment.js';
 import GObject from 'gi://GObject';
 
-import * as Signals from 'resource:///org/gnome/shell/misc/signals.js';
+import * as Signals from 'resource:///org/cove/mantle/misc/signals.js';
 
-import {TransientSignalHolder, registerDestroyableType} from 'resource:///org/gnome/shell/misc/signalTracker.js';
+import {TransientSignalHolder, registerDestroyableType} from 'resource:///org/cove/mantle/misc/signalTracker.js';
 
 const Destroyable = GObject.registerClass({
     Signals: {'destroy': {}},

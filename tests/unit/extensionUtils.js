@@ -1,8 +1,8 @@
 import Gio from 'gi://Gio';
 import GLib from 'gi://GLib';
 
-import 'resource:///org/gnome/shell/ui/environment.js';
-import * as ExtensionUtils from 'resource:///org/gnome/shell/misc/extensionUtils.js';
+import 'resource:///org/cove/mantle/ui/environment.js';
+import * as ExtensionUtils from 'resource:///org/cove/mantle/misc/extensionUtils.js';
 
 const fixturesDir = Gio.File.new_for_uri(`${import.meta.url}/../fixtures/extensions`);
 

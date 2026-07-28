@@ -22,11 +22,11 @@
 //
 // SPDX-License-Identifier: GPL-2.0-or-later
 
-import 'resource:///org/gnome/shell/ui/environment.js';
+import 'resource:///org/cove/mantle/ui/environment.js';
 import GLib from 'gi://GLib';
 import Gio from 'gi://Gio';
 
-import * as TimeLimitsManager from 'resource:///org/gnome/shell/misc/timeLimitsManager.js';
+import * as TimeLimitsManager from 'resource:///org/cove/mantle/misc/timeLimitsManager.js';
 
 // Convenience aliases
 const {TimeLimitsState, UserState} = TimeLimitsManager;

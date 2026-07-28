@@ -23,7 +23,7 @@ const CHEVRON = '>>> ';
 /* Imports...feel free to add here as needed */
 const commandHeader = `
     const {Clutter, Gio, GLib, GObject, Meta, Shell, St} = imports.gi;
-    const Main = await import('resource:///org/gnome/shell/ui/main.js');
+    const Main = await import('resource:///org/cove/mantle/ui/main.js');
 
     /* Utility functions...we should probably be able to use these
      * in the shell core code too. */

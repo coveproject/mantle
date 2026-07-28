@@ -457,7 +457,7 @@ class KeyboardModel {
 
     _loadModel(groupName) {
         const file = Gio.File.new_for_uri(
-            `resource:///org/gnome/shell/osk-layouts/${groupName}.json`);
+            `resource:///org/cove/mantle/osk-layouts/${groupName}.json`);
         const [success_, contents] = file.load_contents(null);
 
         const decoder = new TextDecoder();
@@ -957,7 +957,7 @@ const EmojiSelection = GObject.registerClass({
     }
 
     _populateSections() {
-        const file = Gio.File.new_for_uri('resource:///org/gnome/shell/osk-layouts/emoji.json');
+        const file = Gio.File.new_for_uri('resource:///org/cove/mantle/osk-layouts/emoji.json');
         const [success_, contents] = file.load_contents(null);
 
         const emoji = JSON.parse(new TextDecoder().decode(contents));

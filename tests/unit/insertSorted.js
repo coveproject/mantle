@@ -2,9 +2,9 @@
 
 // Needed so that Util can bring some UI stuff
 // we don't actually use
-import 'resource:///org/gnome/shell/ui/environment.js';
+import 'resource:///org/cove/mantle/ui/environment.js';
 
-import {insertSorted} from 'resource:///org/gnome/shell/misc/util.js';
+import {insertSorted} from 'resource:///org/cove/mantle/misc/util.js';
 
 describe('insertSorted()', () => {
     it('uses integer sorting by default', () => {

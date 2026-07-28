@@ -1,5 +1,5 @@
 <schemalist>
-  <schema id="org.gnome.shell" path="/org/gnome/shell/"
+  <schema id="org.cove.mantle" path="/org/cove/mantle/"
           gettext-domain="@GETTEXT_PACKAGE@">
     <key name="development-tools" type="b">
       <default>true</default>
@@ -131,14 +131,14 @@
           • “position”: the position of the application icon in the page
       </description>
     </key>
-    <child name="keybindings" schema="org.gnome.shell.keybindings"/>
-    <child name="app-switcher" schema="org.gnome.shell.app-switcher"/>
-    <child name="window-switcher" schema="org.gnome.shell.window-switcher"/>
-    <child name="world-clocks" schema="org.gnome.shell.world-clocks"/>
-    <child name="weather" schema="org.gnome.shell.weather"/>
+    <child name="keybindings" schema="org.cove.mantle.keybindings"/>
+    <child name="app-switcher" schema="org.cove.mantle.app-switcher"/>
+    <child name="window-switcher" schema="org.cove.mantle.window-switcher"/>
+    <child name="world-clocks" schema="org.cove.mantle.world-clocks"/>
+    <child name="weather" schema="org.cove.mantle.weather"/>
   </schema>
 
-  <schema id="org.gnome.shell.keybindings" path="/org/gnome/shell/keybindings/"
+  <schema id="org.cove.mantle.keybindings" path="/org/cove/mantle/keybindings/"
           gettext-domain="@GETTEXT_PACKAGE@">
     <key name="shift-overview-up" type="as">
       <default>["&lt;Super&gt;&lt;Alt&gt;Up"]</default>
@@ -304,8 +304,8 @@
     </key>
   </schema>
 
-  <schema id="org.gnome.shell.app-switcher"
-          path="/org/gnome/shell/app-switcher/"
+  <schema id="org.cove.mantle.app-switcher"
+          path="/org/cove/mantle/app-switcher/"
           gettext-domain="@GETTEXT_PACKAGE@">
     <key type="b" name="current-workspace-only">
       <default>false</default>
@@ -317,15 +317,15 @@
     </key>
   </schema>
 
-  <enum id="org.gnome.shell.window-switcher.AppIconMode">
+  <enum id="org.cove.mantle.window-switcher.AppIconMode">
     <value value="1" nick="thumbnail-only"/>
     <value value="2" nick="app-icon-only"/>
     <value value="3" nick="both"/>
   </enum>
-  <schema id="org.gnome.shell.window-switcher"
-          path="/org/gnome/shell/window-switcher/"
+  <schema id="org.cove.mantle.window-switcher"
+          path="/org/cove/mantle/window-switcher/"
           gettext-domain="@GETTEXT_PACKAGE@">
-    <key name="app-icon-mode" enum="org.gnome.shell.window-switcher.AppIconMode">
+    <key name="app-icon-mode" enum="org.cove.mantle.window-switcher.AppIconMode">
       <default>'both'</default>
       <summary>The application icon mode.</summary>
       <description>
@@ -344,7 +344,7 @@
     </key>
   </schema>
 
-  <schema id="org.gnome.shell.world-clocks" path="/org/gnome/shell/world-clocks/"
+  <schema id="org.cove.mantle.world-clocks" path="/org/cove/mantle/world-clocks/"
           gettext-domain="@GETTEXT_PACKAGE@">
     <key name="locations" type="av">
       <summary>Locations</summary>
@@ -355,7 +355,7 @@
     </key>
   </schema>
 
-  <schema id="org.gnome.shell.weather" path="/org/gnome/shell/weather/"
+  <schema id="org.cove.mantle.weather" path="/org/cove/mantle/weather/"
           gettext-domain="@GETTEXT_PACKAGE@">
     <key name="automatic-location" type="b">
       <summary>Automatic location</summary>

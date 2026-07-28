@@ -416,7 +416,7 @@ async function _handleLockScreenWarning() {
 function _getStylesheet(name) {
     let stylesheet;
 
-    stylesheet = Gio.File.new_for_uri(`resource:///org/gnome/shell/theme/${name}`);
+    stylesheet = Gio.File.new_for_uri(`resource:///org/cove/mantle/theme/${name}`);
     if (stylesheet.query_exists(null))
         return stylesheet;
 

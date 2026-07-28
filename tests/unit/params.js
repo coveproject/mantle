@@ -1,4 +1,4 @@
-import * as Params from 'resource:///org/gnome/shell/misc/params.js';
+import * as Params from 'resource:///org/cove/mantle/misc/params.js';
 
 describe('Params.parse()', () => {
     const defaults = {

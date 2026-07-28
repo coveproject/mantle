@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gresources>
-  <gresource prefix="/org/gnome/shell/theme">
+  <gresource prefix="/org/cove/mantle/theme">
     <file>calendar-today.svg</file>
     <file>calendar-today-light.svg</file>
     <file>gnome-shell-dark.css</file>

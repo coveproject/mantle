@@ -1,6 +1,6 @@
-import 'resource:///org/gnome/shell/ui/environment.js';
+import 'resource:///org/cove/mantle/ui/environment.js';
 
-import * as JsParse from 'resource:///org/gnome/shell/misc/jsParse.js';
+import * as JsParse from 'resource:///org/cove/mantle/misc/jsParse.js';
 
 //
 // Test javascript parsing

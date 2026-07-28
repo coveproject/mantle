@@ -1,8 +1,8 @@
 import GObject from 'gi://GObject';
 
-import 'resource:///org/gnome/shell/ui/environment.js';
+import 'resource:///org/cove/mantle/ui/environment.js';
 
-import {InjectionManager} from 'resource:///org/gnome/shell/extensions/extension.js';
+import {InjectionManager} from 'resource:///org/cove/mantle/extensions/extension.js';
 
 const FIXED_NUMBER = 42;
 
