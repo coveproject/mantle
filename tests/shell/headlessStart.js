@@ -4,8 +4,8 @@ import GLib from 'gi://GLib';
 import MetaTest from 'gi://MetaTest';
 import Shell from 'gi://Shell';
 
-import * as Main from 'resource:///org/gnome/shell/ui/main.js';
-import * as Scripting from 'resource:///org/gnome/shell/ui/scripting.js';
+import * as Main from 'resource:///org/cove/mantle/ui/main.js';
+import * as Scripting from 'resource:///org/cove/mantle/ui/scripting.js';
 
 // This script tests that the shell handles connecting monitors after startup
 // is properly handled.

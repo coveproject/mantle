@@ -21,10 +21,10 @@
 //
 // SPDX-License-Identifier: GPL-2.0-or-later
 
-import 'resource:///org/gnome/shell/ui/environment.js';
+import 'resource:///org/cove/mantle/ui/environment.js';
 import GLib from 'gi://GLib';
 
-import * as BreakManager from 'resource:///org/gnome/shell/misc/breakManager.js';
+import * as BreakManager from 'resource:///org/cove/mantle/misc/breakManager.js';
 
 // Convenience alias
 const {BreakState} = BreakManager;

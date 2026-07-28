@@ -113,12 +113,12 @@
       // override colors above for when today is a weekend
       color: -st-accent-fg-color !important;
       &.calendar-day-with-events {
-        background-image: url("resource:///org/gnome/shell/theme/calendar-today.svg") !important; // always use light asset with .default style
+        background-image: url("resource:///org/cove/mantle/theme/calendar-today.svg") !important; // always use light asset with .default style
       }
     }
 
     &.calendar-day-with-events {
-      background-image: if($variant == 'light', url("resource:///org/gnome/shell/theme/calendar-today-light.svg"),url("resource:///org/gnome/shell/theme/calendar-today.svg"));
+      background-image: if($variant == 'light', url("resource:///org/cove/mantle/theme/calendar-today-light.svg"),url("resource:///org/cove/mantle/theme/calendar-today.svg"));
       background-size: contain;
     }
   }

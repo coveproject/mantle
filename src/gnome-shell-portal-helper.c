@@ -25,7 +25,7 @@ main (int argc, char *argv[])
   gjs_context_set_argv(context, argc - 1, (const char**)argv + 1);
 
   if (!gjs_context_eval_module_file (context,
-                                     "resource:///org/gnome/shell/portalHelper/main.js",
+                                     "resource:///org/cove/mantle/portalHelper/main.js",
                                      &status,
                                      &error))
     {

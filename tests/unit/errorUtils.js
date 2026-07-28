@@ -1,7 +1,7 @@
 import GLib from 'gi://GLib';
 import Gio from 'gi://Gio';
 
-import {logErrorUnlessCancelled} from 'resource:///org/gnome/shell/misc/errorUtils.js';
+import {logErrorUnlessCancelled} from 'resource:///org/cove/mantle/misc/errorUtils.js';
 
 describe('logErrorUnlessCancelled()', () => {
     let spy;

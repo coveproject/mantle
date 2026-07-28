@@ -104,19 +104,19 @@ schemaconf.set('APP_GRID_APPS', run_command(
   check: true,
 ).stdout())
 schema = configure_file(
-  input: 'org.gnome.shell.gschema.xml.in',
-  output: 'org.gnome.shell.gschema.xml',
+  input: 'org.cove.mantle.gschema.xml.in',
+  output: 'org.cove.mantle.gschema.xml',
   configuration: schemaconf,
   install_dir: schemadir
 )
-install_data('00_org.gnome.shell.gschema.override', install_dir: schemadir)
+install_data('00_org.cove.mantle.gschema.override', install_dir: schemadir)
 
 if have_systemd
   unitconf = configuration_data()
   unitconf.set('bindir', bindir)
   configure_file(
-    input: 'org.gnome.Shell@.service.in',
-    output: 'org.gnome.Shell@.service',
+    input: 'org.cove.Mantle@.service.in',
+    output: 'org.cove.Mantle@.service',
     configuration: unitconf,
     install_dir: systemduserunitdir
   )

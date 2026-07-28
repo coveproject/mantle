@@ -1,7 +1,7 @@
 // Test cases for version comparison
 
-import 'resource:///org/gnome/shell/ui/environment.js';
-import {GNOMEversionCompare} from 'resource:///org/gnome/shell/misc/util.js';
+import 'resource:///org/cove/mantle/ui/environment.js';
+import {GNOMEversionCompare} from 'resource:///org/cove/mantle/misc/util.js';
 
 describe('GNOMEversionCompare()', () => {
     it('compares matching versions', () => {

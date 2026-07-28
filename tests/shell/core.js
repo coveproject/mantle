@@ -2,8 +2,8 @@
 
 import * as System from 'system';
 
-import * as Main from 'resource:///org/gnome/shell/ui/main.js';
-import * as Scripting from 'resource:///org/gnome/shell/ui/scripting.js';
+import * as Main from 'resource:///org/cove/mantle/ui/main.js';
+import * as Scripting from 'resource:///org/cove/mantle/ui/scripting.js';
 
 // This performance script measure the most important (core) performance
 // metrics for the shell. By looking at the output metrics of this script

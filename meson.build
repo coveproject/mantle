@@ -1,4 +1,4 @@
-project('gnome-shell', 'c',
+project('mantle', 'c',
   version: '50.3',
   meson_version: '>= 1.3.0',
   license: 'GPL-2.0-or-later',

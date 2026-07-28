@@ -1,7 +1,7 @@
 import GLib from 'gi://GLib';
 import Gio from 'gi://Gio';
 
-import * as FileUtils from 'resource:///org/gnome/shell/misc/fileUtils.js';
+import * as FileUtils from 'resource:///org/cove/mantle/misc/fileUtils.js';
 
 const SUBDIR = 'collect-datadirs';
 

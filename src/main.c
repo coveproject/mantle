@@ -489,7 +489,7 @@ list_modes (const char  *option_name,
   shell_introspection_init ();
 
   if (!gjs_context_eval_module_file (context,
-                                     "resource:///org/gnome/shell/ui/listModes.js",
+                                     "resource:///org/cove/mantle/ui/listModes.js",
                                      &status,
                                      NULL))
       g_message ("Retrieving list of available modes failed.");
@@ -693,7 +693,7 @@ main (int argc, char **argv)
   GjsContext *gjs_context = _shell_global_get_gjs_context (shell_global_get());
   uint8_t status;
   if (!gjs_context_eval_module_file (gjs_context,
-                                     "resource:///org/gnome/shell/ui/init.js",
+                                     "resource:///org/cove/mantle/ui/init.js",
                                      &status,
                                      &error))
     {

@@ -2,8 +2,8 @@
 
 import Pango from 'gi://Pango';
 
-import 'resource:///org/gnome/shell/ui/environment.js';
-import {fixMarkup} from 'resource:///org/gnome/shell/misc/util.js';
+import 'resource:///org/cove/mantle/ui/environment.js';
+import {fixMarkup} from 'resource:///org/cove/mantle/misc/util.js';
 
 describe('fixMarkup()', () => {
     function convertAndEscape(text) {

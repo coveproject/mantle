@@ -26,7 +26,7 @@ function _ensureIfaceResource() {
 export function loadInterfaceXML(iface) {
     _ensureIfaceResource();
 
-    const uri = `resource:///org/gnome/shell/dbus-interfaces/${iface}.xml`;
+    const uri = `resource:///org/cove/mantle/dbus-interfaces/${iface}.xml`;
     const f = Gio.File.new_for_uri(uri);
 
     try {

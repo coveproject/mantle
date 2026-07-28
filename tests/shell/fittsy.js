@@ -3,9 +3,9 @@
 import Clutter from 'gi://Clutter';
 import Shell from 'gi://Shell';
 
-import * as Main from 'resource:///org/gnome/shell/ui/main.js';
-import * as Scripting from 'resource:///org/gnome/shell/ui/scripting.js';
-import {sleep} from 'resource:///org/gnome/shell/ui/scripting.js';
+import * as Main from 'resource:///org/cove/mantle/ui/main.js';
+import * as Scripting from 'resource:///org/cove/mantle/ui/scripting.js';
+import {sleep} from 'resource:///org/cove/mantle/ui/scripting.js';
 
 const {Orientation, PickMode, TextDirection} = Clutter;
 const EPSILON = 0.1;
